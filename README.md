@@ -1,13 +1,13 @@
 <div align="center">
-  <h1>GrantFox-Frontend</h1>
-  <p><strong>Main web application for the GrantFox platform.</strong></p>
+  <h1>sharif-funding-ui</h1>
+  <p><strong>Main web application for the Sharif platform.</strong></p>
 </div>
 
 <br />
 
 ## 📖 Overview
 
-GrantFox-Frontend is a critical component of our decentralized ecosystem. This repository contains the source code, tests, and deployment configurations necessary to run the service. Built with modern, enterprise-grade architecture, it ensures high availability, secure execution, and seamless integration with the broader network.
+sharif-funding-ui is a critical component of our decentralized ecosystem. This repository contains the source code, tests, and deployment configurations necessary to run the service. Built with modern, enterprise-grade architecture, it ensures high availability, secure execution, and seamless integration with the broader network.
 
 ## ✨ Key Features
 
@@ -26,8 +26,8 @@ GrantFox-Frontend is a critical component of our decentralized ecosystem. This r
 
 \\\ash
 # Clone the repository
-git clone https://github.com/YourOrganization/GrantFox-Frontend.git
-cd GrantFox-Frontend
+git clone https://github.com/YourOrganization/sharif-funding-ui.git
+cd sharif-funding-ui
 
 # Install dependencies and build
 # (Refer to package.json or Cargo.toml for specific build commands)
