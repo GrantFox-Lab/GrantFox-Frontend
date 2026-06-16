@@ -1,0 +1,15 @@
+services:
+  ui-dev:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: sharif-funding-ui-dev
+    ports:
+      - "3000:3000"
+    volumes:
+      # Mount the local directory to the container to enable hot-reloading
+      - .:/usr/src/app
+      # Prevent the local node_modules from overwriting the container's linux-compiled modules
+      - /usr/src/app/node_modules
+    environment:
+      - NODE_ENV=development
